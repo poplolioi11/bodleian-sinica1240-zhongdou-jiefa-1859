@@ -1,0 +1,42 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.24156751",
+  "base_archive_sha256": "2d91dd6e5e809883788a8758dc8676c11665210ded683138959dd43d618818f0",
+  "concept_doi": "10.5281/zenodo.23870177",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 5,
+      "unit": "p07-c06",
+      "start": 11,
+      "end": 12,
+      "before": "為",
+      "after": "爲",
+      "decision": "採用",
+      "reason": "「甚」與「可」間上方為斜撇，左有長筆，中、右有分開的短筆，下方連折及四點清楚，依爪形字頭錄「爲」。",
+      "source_image_sha256": "bb32643cac3f51ba27a174b59639dc24e6660207b56555e64561bda5053d5f00",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/2f1a12ef-6d9b-4353-80bd-608f79ae98f8/full/2500,/0/default.jpg",
+      "image_size": [
+        2500,
+        2302
+      ],
+      "bbox_xyxy": [
+        575,
+        1080,
+        662,
+        1210
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        565,
+        411,
+        674,
+        1635
+      ]
+    }
+  ]
+}

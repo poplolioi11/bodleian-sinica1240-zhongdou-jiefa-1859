@@ -1,0 +1,111 @@
+{
+  "version": "0.2.2",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 930,
+      "sha256": "301d585678d43c5f8e0ca73b9ff119da72101321c0aa59360b2109be430090d9"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 2156,
+      "sha256": "f010bfe9c2028c6ea22b0244f56a0fe220fef93cd2601bbc18c5975f4d7ab0fb"
+    },
+    {
+      "path": "COLLATION.md",
+      "bytes": 1954,
+      "sha256": "5ec87c80beb101b63acf1b39b5183141612df3d96cd9083cdd1ec7e72a47b57f"
+    },
+    {
+      "path": "CORRECTIONS-history-v0.2.0.json",
+      "bytes": 19440,
+      "sha256": "22b2515874e7e29033d9fa26093a18a722133a5bfdad95a1f713ebcf61673f96"
+    },
+    {
+      "path": "CORRECTIONS.json",
+      "bytes": 1314,
+      "sha256": "1dac2da1c66b078a9a0b1885019f9091807dbb64779790502a1dd4b0246bb08f"
+    },
+    {
+      "path": "CORRECTIONS.md",
+      "bytes": 949,
+      "sha256": "815bd6f5dbda3b294cf7ab1eddbed29de11cf6b9b3a0b36ff4a909b1389710d8"
+    },
+    {
+      "path": "ERRATA.md",
+      "bytes": 1392,
+      "sha256": "b50780b940bab70ec917f10c12b71546c7bfaf46b24c1b2c10d960654783ba92"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 577,
+      "sha256": "c8e80eaef95cb82bf4d1b245c08c396c03b8f1612f7603a8180242d4872a0ca8"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 1961,
+      "sha256": "5a1fc52599c36752a294fe366ae2e15e6d63f68f0780348d5fcd2de5fd3aaffd"
+    },
+    {
+      "path": "PUBLIC-FILES.txt",
+      "bytes": 338,
+      "sha256": "3862f9d0d7f0e1862e6bced813e34740ad1078eee1cb593afadbfb5fd7c30b55"
+    },
+    {
+      "path": "QUALITY-AND-CONTRIBUTIONS.md",
+      "bytes": 1483,
+      "sha256": "c0c86065398c66a7c2e58f747bc41addcdb19588fa4efc8dd50faaec2180e07c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3982,
+      "sha256": "05e8bd05c93282426bb3c43a5652fd7f197be7b4edd1d14eca73a562698fc00d"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 535,
+      "sha256": "d399aef9dae87d3f6ae0860ae404bd827b19c136cfe8bf07379e8774fa8451d0"
+    },
+    {
+      "path": "SCHEMA.json",
+      "bytes": 6234,
+      "sha256": "1b954676dd670cf3c2630b43335a6df5a3599fdbfa29c34e0fe07cc77c5bad3f"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 1536,
+      "sha256": "ad4d534b985dd54e5ca4b94326e0fcde5cf9e9257453d351e8d8d88dd9f869f0"
+    },
+    {
+      "path": "book.json",
+      "bytes": 35352,
+      "sha256": "e6ad6be412f64dae9695a3549e4f97ef4987e79688a89b405f0747765609b628"
+    },
+    {
+      "path": "book.tei.xml",
+      "bytes": 30268,
+      "sha256": "868a9252e2a1156d27e3213cec749aaff8680ef8eaf936c913f0ed02951ba97a"
+    },
+    {
+      "path": "book.txt",
+      "bytes": 5529,
+      "sha256": "c123babcad9edb93af2d3e76c10bd886175f974116637b8b10b4ec3a7267662c"
+    },
+    {
+      "path": "errata.json",
+      "bytes": 1487,
+      "sha256": "80479d4da272e0d874bc443da227acf7e96be2dad9b62ecc3db726c2565023b3"
+    },
+    {
+      "path": "source-pages.json",
+      "bytes": 5045,
+      "sha256": "dad224a709d77a31814de0700e57d0aced095fac5f2f01b2198c8154e46bf17b"
+    },
+    {
+      "path": "uncertainties.json",
+      "bytes": 4058,
+      "sha256": "f32e5952c0605bfacfa5088656113f31ebbde7b5f316cf5b4bcdca359823b334"
+    }
+  ],
+  "self_hash": "MANIFEST.json and SHA256SUMS excluded here to avoid circular digests; SHA256SUMS binds this manifest."
+}

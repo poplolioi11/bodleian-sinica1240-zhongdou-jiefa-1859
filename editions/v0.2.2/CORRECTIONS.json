@@ -1,0 +1,33 @@
+{
+  "schema": "targeted-public-corrections/1",
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_doi": "10.5281/zenodo.23870679",
+  "review_date": "2026-11-12",
+  "proposal_count": 1,
+  "occurrence_count": 1,
+  "changed_codepoints": 1,
+  "retained_occurrences": 0,
+  "review_scope": "Targeted, non-blind source-image review of specified reader proposals. Candidates were exposed. No new full-book independent collation, human review, expert review, peer review or measured accuracy is claimed.",
+  "changes": [
+    {
+      "case_id": "reader-note-b2-17--p04-c08",
+      "page_id": "f04",
+      "unit_id": "p04-c08",
+      "segment_id": null,
+      "range": {
+        "start": 0,
+        "end": 1,
+        "counting": "zero-based Unicode code points, end-exclusive"
+      },
+      "before": "疼",
+      "proposed": "瘢",
+      "after": "瘢",
+      "decision": "adopted",
+      "reason": "疒內為左右複合：左舟形具多道橫畫，右側為殳形收筆；不是冬的上部交叉及下方兩點。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/00c471fd-cddb-4816-a0e6-5cf77ca15961/full/2500,/0/default.jpg",
+      "source_sha256": "535ba882ab11078cf86e6595d1c40b88d1440ef5a7615fb075f7ffa932f6aee7"
+    }
+  ],
+  "historical_corrections_file": "CORRECTIONS-history-v0.2.0.json"
+}
